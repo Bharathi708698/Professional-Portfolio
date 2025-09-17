@@ -1,0 +1,30 @@
+{
+  "files": {
+    "main.css": "/Professional-Portfolio/static/css/main.acef5800.css",
+    "main.js": "/Professional-Portfolio/static/js/main.e4948e82.js",
+    "static/media/Blog App.png": "/Professional-Portfolio/static/media/Blog App.53cd6d085475c28cd261.png",
+    "static/media/Ecommerce Site.png": "/Professional-Portfolio/static/media/Ecommerce Site.6497ffcd84e1a817365a.png",
+    "static/media/Bharathi M  Personal Resume.pdf": "/Professional-Portfolio/static/media/Bharathi M  Personal Resume.446c9209bc0248996874.pdf",
+    "static/media/newProfile.jpg": "/Professional-Portfolio/static/media/newProfile.3e5f685177db10ac6e37.jpg",
+    "static/media/API_Gateway.png": "/Professional-Portfolio/static/media/API_Gateway.da4917113e3f0aae6995.png",
+    "static/media/connecting.png": "/Professional-Portfolio/static/media/connecting.2b9050cd912733efb0fc.png",
+    "static/media/javascript.png": "/Professional-Portfolio/static/media/javascript.c8556f854b25c03698ae.png",
+    "static/media/chatty.png": "/Professional-Portfolio/static/media/chatty.7bbae1c53afa69c47de3.png",
+    "static/media/responsive.png": "/Professional-Portfolio/static/media/responsive.503a4ef91575d85b384f.png",
+    "static/media/backend.png": "/Professional-Portfolio/static/media/backend.d422aa86c522e5e7f717.png",
+    "static/media/frontend.png": "/Professional-Portfolio/static/media/frontend.da45d2c90f769ea6f204.png",
+    "static/media/nodejs.png": "/Professional-Portfolio/static/media/nodejs.007e99f68b718e476aba.png",
+    "static/media/css.png": "/Professional-Portfolio/static/media/css.02d225c7df0b28341d8d.png",
+    "static/media/chatbot.png": "/Professional-Portfolio/static/media/chatbot.8440c002bdc88f77f29c.png",
+    "static/media/lambda.png": "/Professional-Portfolio/static/media/lambda.81c0d39366aca8dfaccb.png",
+    "static/media/js.png": "/Professional-Portfolio/static/media/js.3dfb665e058d08c99f28.png",
+    "static/media/contact.jpeg": "/Professional-Portfolio/static/media/contact.048135ae801ddf565f30.jpeg",
+    "index.html": "/Professional-Portfolio/index.html",
+    "main.acef5800.css.map": "/Professional-Portfolio/static/css/main.acef5800.css.map",
+    "main.e4948e82.js.map": "/Professional-Portfolio/static/js/main.e4948e82.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.acef5800.css",
+    "static/js/main.e4948e82.js"
+  ]
+}
