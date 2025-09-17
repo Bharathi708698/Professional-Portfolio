@@ -14,7 +14,10 @@ import Certificate1 from './image/responsive.png';
 import Certificate2 from './image/javascript.png';
 import Certificate3 from './image/frontend.png';
 import Certificate4 from './image/backend.png';
-import Contact from './image/contact.jpg';
+import Contact from './image/contact.jpeg';
+import Contact_Old from './image/contact_old.jpg';
+import Contact_New from './image/connecting.png';
+
 import Resume from './image/Bharathi M  Personal Resume.pdf';
 import Ec2 from './image/EC2.png';
 import S3 from './image/S3.png';
@@ -47,7 +50,9 @@ export {
     S3,
     Lambda,
     ApiGateway,
-    Cloudfront
+    Cloudfront,
+    Contact_New,
+    Contact_Old
 };
 
 

@@ -1,7 +1,7 @@
 import React from "react";
 import { RxResume } from "react-icons/rx";
 import { BsGithub } from "react-icons/bs";
-import { Contact, Resume } from "../../assets/index";
+import { Resume, Contact_Old } from "../../assets/index";
 
 const ContactLeft = () => {
   const handleMailRedirect = () => {
@@ -13,7 +13,7 @@ const ContactLeft = () => {
     <div className="w-full lgl:w-[35%] h-full bg-gradient-to-r from-[#1e2024] to-[#23272b] p-4 lgl:p-8 rounded-lg shadow-shadowOne flex flex-col gap-8 justify-center">
       <img
         className="w-full h-64 object-cover rounded-lg mb-2"
-        src={Contact}
+        src={Contact_Old}
         alt="contactImg"
       />
       <div className="flex flex-col gap-4">

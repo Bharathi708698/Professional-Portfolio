@@ -18,18 +18,23 @@ const Experience = () => {
             <h2 className="text-2xl md:text-4xl font-bold">Job Experience</h2>
           </div>
           <div
-            className="mt-14 lgl:mt-1 w-full lgl:w-full h-[400px] border-l-[6px] border-l-black
+            className="mt-14 lgl:mt-1 w-full lgl:w-full h-[500px] border-l-[6px] border-l-black
                  border-opacity-30 flex flex-col gap-10"
           >
             <EducationCard
               title="ZustPe Payments Private Limited"
               subTitle="Fullstack MERN Developer"
-              Experience="June 2023 - July 2024"
+              Experience="June 1st, 2023 - June 30th, 2024"
             />
             <EducationCard
               title="ZustPe Technologies Private Limited"
+              subTitle="Chief Technology Officer"
+              Experience="July 1st 2024 - June 30th, 2025"
+            />
+            <EducationCard
+              title="Ajaava Technologies Private Limited"
               subTitle="Fullstack MERN Developer"
-              Experience="July 2024 - June 2025"
+              Experience="July 28th, 2025 - Present"
             />
           </div>
         </div>
@@ -40,7 +45,7 @@ const Experience = () => {
               Technical Knowledge
             </h2>
           </div>
-          <div className="mt-14 lgl:mt-1 w-full lgl:w-full h-[700px] border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-5">
+          <div className="mt-14 lgl:mt-1 w-full lgl:w-full h-[800px] border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-5">
             <ExperienceCard subTitle="Built scalable, high-performance web applications using the MERN stack (MongoDB, Express.js, React, Node.js)." />
             <ExperienceCard subTitle="Developed dynamic and responsive front-end interfaces using HTML, CSS, JavaScript, and React.js." />
             <ExperienceCard subTitle="Designed and implemented RESTful APIs with Express.js and Node.js, integrating third-party services where needed." />

@@ -7,9 +7,9 @@ import { MyProfile, Resume } from "../../assets/index";
 const Banner = () => {
   const [text] = useTypewriter({
     words: [
-      "Enthusiastic Developer.",
       "Full Stack Developer.",
       "MERN Stack Developer.",
+      "Entrepreneur"
     ],
     loop: true,
     typeSpeed: 20,
@@ -38,29 +38,37 @@ const Banner = () => {
             />
           </h2>
           <p className="text-base font-bodyFont leading-6 tracking-wide">
-            Hi, I'm Bharathi M — a Mechanical Engineering graduate turned Full-Stack
-            Developer with 2+ years of professional experience in the MERN Stack
-            (MongoDB, Express.js, React, and Node.js). What began as a
-            self-taught journey has evolved into a strong foundation in building
-            scalable, responsive web applications from the ground up.
+            Hi, I'm Bharathi Murugesan — a Mechanical Engineering graduate
+            turned Full-Stack Developer with 2+ years of professional experience
+            in the MERN Stack (MongoDB, Express.js, React, and Node.js). What
+            began as a self-taught journey has evolved into a strong foundation
+            in building scalable, responsive web applications from the ground
+            up. Over the past two years, I've worked on real-world projects that
+            combine performance with user-focused design, contributing to
+            diverse industries such as FinTech, Regulatory Technology (RegTech),
+            Enterprise Software, Telecommunications, Automotive, and Energy.
           </p>
           <p>
-            Over the past two years, I've worked on real-world projects that
-            combine performance with user-focused design. From developing
-            RESTful APIs and dynamic front-end interfaces to deploying
-            applications on the cloud, I take pride in delivering solutions that
-            are both functional and impactful.
+            In between, I also worked as a Chief Technology Officer, where I gained hands-on
+            experience in designing system architecture, structuring codebases,
+            and managing development teams. This role gave me valuable insights
+            into project planning, technical leadership, and effective team
+            collaboration—complementing my full-stack development skills with
+            real-world leadership experience.
           </p>
           <p>
-            I also bring hands-on experience with server management and cloud
-            deployment, including: AWS EC2 for server, hosting and scaling Nginx
-            for reverse proxy and load balancing and S3 for static file storage and
-            content delivery
+            From developing RESTful APIs and dynamic front-end interfaces to
+            deploying applications on the cloud, I take pride in delivering
+            solutions that are both functional and impactful. I also bring
+            hands-on experience with server management and cloud deployment,
+            including: AWS EC2 for server hosting and scaling, Nginx for reverse
+            proxy and load balancing, and S3 for static file storage and content
+            delivery.
           </p>
           <p>
-            For me, coding is more than syntax—it's a blend of creativity and
-            logic that drives innovation. I'm passionate about writing clean,
-            maintainable code and always eager to explore new tools and
+            For me, coding is more than just syntax—it's a blend of creativity
+            and logic that drives innovation. I'm passionate about writing
+            clean, maintainable code and always eager to explore new tools and
             technologies that push boundaries.
           </p>
         </div>
